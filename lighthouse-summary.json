@@ -1,0 +1,11 @@
+{
+  "environment": "Local Chrome Lighthouse mobile run; not production",
+  "date": "2026-12-15",
+  "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "cumulativeLayoutShift": 0
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": "1.0",
+  "site": {
+    "name": "Keshav.apps",
+    "author": "Keshav Kumar",
+    "url": "https://apps.keshav.fyi",
+    "title": "Keshav.apps | Software Applications by Keshav Kumar",
+    "description": "Explore software applications, technical experiments and digital products developed by Keshav Kumar.",
+    "hero": {
+      "eyebrow": "THE APPLICATION LAB",
+      "headline": "Ideas into applications.",
+      "description": "Explore, experience and interact with the software I build."
+    },
+    "footer": "Designed, developed and maintained by Keshav Kumar.",
+    "links": {
+      "home": "https://keshav.fyi",
+      "portfolio": "https://portfolio.keshav.fyi",
+      "github": "https://github.com/K3shavC0des",
+      "linkedin": "https://linkedin.com/in/k2008",
+      "email": "me@keshav.fyi"
+    },
+    "catalogTitle": "The collection",
+    "closing": {
+      "headline": "Built to be explored.",
+      "description": "Each application has its own home. This is where they come together."
+    }
+  },
+  "apps": [
+    {
+      "id": "sarview",
+      "name": "SARView",
+      "tagline": "Satellite evidence. Clearer field decisions.",
+      "shortDescription": "A team-built prototype that compares satellite soil-moisture observations to help prioritize field checks.",
+      "description": "A team-built prototype from the NASA Space Apps Challenge in Ottawa. It compares satellite soil-moisture observations through a Python processing pipeline, Node.js ranking APIs, and a MapLibre dashboard, with dates, source details, and missing evidence made visible.",
+      "category": "Earth observation",
+      "status": "live",
+      "version": null,
+      "featured": true,
+      "visible": true,
+      "displayOrder": 0,
+      "icon": null,
+      "accentColor": "#9a6b2d",
+      "screenshots": [],
+      "urls": {
+        "live": "https://sarview.apps.keshav.fyi",
+        "source": "https://github.com/K3shavC0des/KMAHackathonProject",
+        "portfolio": "https://portfolio.keshav.fyi/projects.html#sarview"
+      },
+      "technologies": [
+        "Python",
+        "NumPy",
+        "h5py",
+        "Node.js",
+        "JavaScript",
+        "MapLibre GL JS",
+        "NASA POWER"
+      ],
+      "features": [
+        "Satellite soil-moisture comparison",
+        "Evidence-aware field prioritization",
+        "Map-based observations"
+      ],
+      "tags": [
+        "satellite",
+        "soil",
+        "agriculture",
+        "map"
+      ],
+      "problemStatement": "Help farmers and crop advisers decide where to inspect possible surface drying while keeping data limitations visible.",
+      "role": "Built the Python pipeline to match satellite passes and export quality-screened soil-moisture cells. Co-developed the ranking APIs and MapLibre dashboard, integrated NASA POWER weather data, and deployed the prototype on GitHub Pages.",
+      "projectType": "Team prototype",
+      "releaseDate": null,
+      "lastUpdated": null
+    },
+    {
+      "id": "qstudy",
+      "name": "QStudy",
+      "tagline": "Find your people. Study together.",
+      "shortDescription": "Study-group matching for university students, with course-based group discovery and membership.",
+      "description": "Study-group matching for university students, with course-based group discovery and membership.",
+      "category": "Education",
+      "status": "preview-unavailable",
+      "version": null,
+      "featured": false,
+      "visible": true,
+      "displayOrder": 1,
+      "icon": null,
+      "accentColor": "#4169B5",
+      "screenshots": [],
+      "urls": {
+        "live": null,
+        "source": null,
+        "portfolio": "https://portfolio.keshav.fyi/projects.html"
+      },
+      "technologies": [
+        "Python",
+        "Flask",
+        "React",
+        "PostgreSQL"
+      ],
+      "features": [
+        "Study-group discovery",
+        "Course-based filtering",
+        "Accounts and group membership"
+      ],
+      "tags": [
+        "students",
+        "study groups"
+      ],
+      "problemStatement": "Help students find others in the same courses to study with.",
+      "role": null,
+      "projectType": null,
+      "releaseDate": null,
+      "lastUpdated": null
+    },
+    {
+      "id": "swipehire",
+      "name": "SwipeHire",
+      "tagline": "A new perspective on r\u00e9sum\u00e9 review.",
+      "shortDescription": "A swipe-based r\u00e9sum\u00e9 review experience that turns uploaded PDFs into a review queue.",
+      "description": "A swipe-based r\u00e9sum\u00e9 review experience that turns uploaded PDFs into a review queue.",
+      "category": "Productivity",
+      "status": "preview-unavailable",
+      "version": null,
+      "featured": false,
+      "visible": true,
+      "displayOrder": 2,
+      "icon": null,
+      "accentColor": "#238575",
+      "screenshots": [],
+      "urls": {
+        "live": null,
+        "source": "https://github.com/K3shavC0des/SwipeHire",
+        "portfolio": "https://portfolio.keshav.fyi/projects.html"
+      },
+      "technologies": [
+        "Python",
+        "Flask",
+        "SQLite",
+        "JavaScript"
+      ],
+      "features": [
+        "PDF r\u00e9sum\u00e9 uploads",
+        "Swipe-based review",
+        "Persistent review decisions"
+      ],
+      "tags": [
+        "recruitment",
+        "resume",
+        "PDF"
+      ],
+      "problemStatement": "Make reviewing a queue of r\u00e9sum\u00e9s easier to navigate.",
+      "role": null,
+      "projectType": null,
+      "releaseDate": null,
+      "lastUpdated": null
+    }
+  ]
+}
