@@ -139,3 +139,10 @@ GitHub references, checked December 15, 2026:
 Catalog text is rendered with DOM `textContent`, never injected as HTML. External destinations require HTTPS; credential-bearing URLs and executable schemes are rejected. Local relative paths are accepted only for images. New-tab links use `noopener noreferrer`. JSON must contain no keys, credentials or private configuration. Individual apps own their authentication, authorization and backend security.
 
 Native `<dialog>` supplies modal focus containment and Escape handling. Focus returns to the Details control; close control is keyboard reachable. Search and category/status controls have labels; counts use a polite live region. Status uses words, not color alone. Focus indicators, reduced motion, image fallbacks and empty/error/retry states are implemented. No third-party analytics or runtime packages are loaded.
+
+
+## Shared ecosystem design
+
+The approved responsive design uses a dark opening theme, white/blue headings, compact mobile navigation, and the shared footer message: “Open to software engineering internships and AI/ML research.” Theme changes apply to the current page; opening or reloading starts dark. No DNS or email records are modified by the source changes.
+
+Header branding and the six navigation links are configured in `apps.json` (`site.header`, `site.navigation`, `site.footerCallout`). `css/navigation.css` and `js/navigation.js` provide the same Menu/theme controls as the main site. SARView is first; only verified live URLs launch.

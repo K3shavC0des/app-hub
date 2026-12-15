@@ -52,6 +52,9 @@
             },
             "description": {
               "type": "string"
+            },
+            "headlineAccent": {
+              "type": "string"
             }
           }
         },
@@ -103,6 +106,45 @@
               "type": "string"
             }
           }
+        },
+        "header": {
+          "type": "object",
+          "properties": {
+            "brand": {
+              "type": "string"
+            },
+            "suffix": {
+              "type": "string"
+            },
+            "section": {
+              "type": "string"
+            }
+          }
+        },
+        "navigation": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label",
+              "url"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "footerCallout": {
+          "type": "string"
         }
       }
     },

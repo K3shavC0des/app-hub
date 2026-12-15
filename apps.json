@@ -7,9 +7,10 @@
     "title": "Keshav.apps | Software Applications by Keshav Kumar",
     "description": "Explore software applications, technical experiments and digital products developed by Keshav Kumar.",
     "hero": {
-      "eyebrow": "THE APPLICATION LAB",
-      "headline": "Ideas into applications.",
-      "description": "Explore, experience and interact with the software I build."
+      "eyebrow": "KESHAV\u2019S APPLICATIONS",
+      "headline": "Software you can try.",
+      "description": "Explore working apps and the engineering behind them.",
+      "headlineAccent": "you can try."
     },
     "footer": "Designed, developed and maintained by Keshav Kumar.",
     "links": {
@@ -19,18 +20,56 @@
       "linkedin": "https://linkedin.com/in/k2008",
       "email": "me@keshav.fyi"
     },
-    "catalogTitle": "The collection",
+    "catalogTitle": "Explore the applications",
     "closing": {
       "headline": "Built to be explored.",
       "description": "Each application has its own home. This is where they come together."
-    }
+    },
+    "header": {
+      "brand": "keshav",
+      "suffix": ".fyi",
+      "section": "Apps"
+    },
+    "navigation": [
+      {
+        "id": "home",
+        "label": "Home",
+        "url": "https://www.keshav.fyi/"
+      },
+      {
+        "id": "apps",
+        "label": "Apps",
+        "url": "https://apps.keshav.fyi/"
+      },
+      {
+        "id": "projects",
+        "label": "Projects",
+        "url": "https://portfolio.keshav.fyi/projects.html"
+      },
+      {
+        "id": "research",
+        "label": "Research",
+        "url": "https://portfolio.keshav.fyi/research.html"
+      },
+      {
+        "id": "about",
+        "label": "About",
+        "url": "https://portfolio.keshav.fyi/about.html"
+      },
+      {
+        "id": "archery",
+        "label": "Archery",
+        "url": "https://portfolio.keshav.fyi/archery.html"
+      }
+    ],
+    "footerCallout": "Open to software engineering internships and AI/ML research."
   },
   "apps": [
     {
       "id": "sarview",
       "name": "SARView",
-      "tagline": "Satellite evidence. Clearer field decisions.",
-      "shortDescription": "A team-built prototype that compares satellite soil-moisture observations to help prioritize field checks.",
+      "tagline": "Satellite data for better field checks.",
+      "shortDescription": "Compare soil-moisture observations and explore where to inspect next.",
       "description": "A team-built prototype from the NASA Space Apps Challenge in Ottawa. It compares satellite soil-moisture observations through a Python processing pipeline, Node.js ranking APIs, and a MapLibre dashboard, with dates, source details, and missing evidence made visible.",
       "category": "Earth observation",
       "status": "live",
@@ -75,8 +114,8 @@
     {
       "id": "qstudy",
       "name": "QStudy",
-      "tagline": "Find your people. Study together.",
-      "shortDescription": "Study-group matching for university students, with course-based group discovery and membership.",
+      "tagline": "Find a study group for your courses.",
+      "shortDescription": "Discover and join university study groups with course-based filtering.",
       "description": "Study-group matching for university students, with course-based group discovery and membership.",
       "category": "Education",
       "status": "preview-unavailable",
@@ -116,8 +155,8 @@
     {
       "id": "swipehire",
       "name": "SwipeHire",
-      "tagline": "A new perspective on r\u00e9sum\u00e9 review.",
-      "shortDescription": "A swipe-based r\u00e9sum\u00e9 review experience that turns uploaded PDFs into a review queue.",
+      "tagline": "A clearer way to review r\u00e9sum\u00e9s.",
+      "shortDescription": "Review uploaded r\u00e9sum\u00e9s in a swipe-based queue and save decisions.",
       "description": "A swipe-based r\u00e9sum\u00e9 review experience that turns uploaded PDFs into a review queue.",
       "category": "Productivity",
       "status": "preview-unavailable",
