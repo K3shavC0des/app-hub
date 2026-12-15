@@ -103,7 +103,7 @@ Place optimized icons in `assets/icons/` and screenshots in `assets/screenshots/
 
 ## GitHub Pages deployment
 
-Nothing has been pushed, deployed, or changed in DNS as part of this implementation. Use a separate repository, for example `K3shavC0des/app-hub`, keeping portfolio, umbrella and individual application repositories independent.
+Source has been pushed to K3shavC0des/app-hub. GitHub Pages is not enabled yet: the collaborator account has write access but the Pages creation API returned HTTP 404. The owner must enable branch deployment (main, root) in Settings → Pages. No DNS records were modified. Use a separate repository, for example `K3shavC0des/app-hub`, keeping portfolio, umbrella and individual application repositories independent.
 
 1. Create the repository in Keshav's account. Copy the contents of this directory into its root, including `.nojekyll` and `CNAME`. Review the files and commit them.
 2. In repository **Settings → Pages**, choose **Deploy from a branch**, then the default branch and **/(root)**. No Node installation/build command is needed. The branch deployment may use GitHub's internal Actions workflow; this project needs no custom Actions file.
