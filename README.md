@@ -146,3 +146,10 @@ Native `<dialog>` supplies modal focus containment and Escape handling. Focus re
 The approved responsive design uses a dark opening theme, white/blue headings, compact mobile navigation, and the shared footer message: “Open to software engineering internships and AI/ML research.” Theme changes apply to the current page; opening or reloading starts dark. No DNS or email records are modified by the source changes.
 
 Header branding and the six navigation links are configured in `apps.json` (`site.header`, `site.navigation`, `site.footerCallout`). `css/navigation.css` and `js/navigation.js` provide the same Menu/theme controls as the main site. SARView is first; only verified live URLs launch.
+
+
+## Latest approved interface update
+
+Pages open dark. Appearance is now a subtle footer control with Dark/Light choices for the current page. The main site, portfolio and Apps use the same mobile side panel, with yellow rectangular framing around blue menu highlights, including touch/mouse presses and focus.
+
+The intro leads directly to compact app cards, with two cards per mobile row. Optional search/filters are below the grid. Authored SVG icons are configured in apps.json. Populated role sections use the shared bold saffron “My Contribution” heading.

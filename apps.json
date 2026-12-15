@@ -69,7 +69,7 @@
       "id": "sarview",
       "name": "SARView",
       "tagline": "Satellite data for better field checks.",
-      "shortDescription": "Compare soil-moisture observations and explore where to inspect next.",
+      "shortDescription": "Compare satellite soil-moisture changes.",
       "description": "A team-built prototype from the NASA Space Apps Challenge in Ottawa. It compares satellite soil-moisture observations through a Python processing pipeline, Node.js ranking APIs, and a MapLibre dashboard, with dates, source details, and missing evidence made visible.",
       "category": "Earth observation",
       "status": "live",
@@ -77,7 +77,7 @@
       "featured": true,
       "visible": true,
       "displayOrder": 0,
-      "icon": null,
+      "icon": "assets/icons/sarview.svg",
       "accentColor": "#9a6b2d",
       "screenshots": [],
       "urls": {
@@ -115,7 +115,7 @@
       "id": "qstudy",
       "name": "QStudy",
       "tagline": "Find a study group for your courses.",
-      "shortDescription": "Discover and join university study groups with course-based filtering.",
+      "shortDescription": "Find study groups for your university courses.",
       "description": "Study-group matching for university students, with course-based group discovery and membership.",
       "category": "Education",
       "status": "preview-unavailable",
@@ -123,7 +123,7 @@
       "featured": false,
       "visible": true,
       "displayOrder": 1,
-      "icon": null,
+      "icon": "assets/icons/qstudy.svg",
       "accentColor": "#4169B5",
       "screenshots": [],
       "urls": {
@@ -147,7 +147,7 @@
         "study groups"
       ],
       "problemStatement": "Help students find others in the same courses to study with.",
-      "role": null,
+      "role": "Built the Flask backend and React interface, designed the database schema and REST API for accounts, study groups and membership, and deployed the app as separate frontend and backend services.",
       "projectType": null,
       "releaseDate": null,
       "lastUpdated": null
@@ -156,7 +156,7 @@
       "id": "swipehire",
       "name": "SwipeHire",
       "tagline": "A clearer way to review r\u00e9sum\u00e9s.",
-      "shortDescription": "Review uploaded r\u00e9sum\u00e9s in a swipe-based queue and save decisions.",
+      "shortDescription": "Review r\u00e9sum\u00e9s in a swipe-based queue.",
       "description": "A swipe-based r\u00e9sum\u00e9 review experience that turns uploaded PDFs into a review queue.",
       "category": "Productivity",
       "status": "preview-unavailable",
@@ -164,7 +164,7 @@
       "featured": false,
       "visible": true,
       "displayOrder": 2,
-      "icon": null,
+      "icon": "assets/icons/swipehire.svg",
       "accentColor": "#238575",
       "screenshots": [],
       "urls": {
@@ -189,7 +189,7 @@
         "PDF"
       ],
       "problemStatement": "Make reviewing a queue of r\u00e9sum\u00e9s easier to navigate.",
-      "role": null,
+      "role": "Built the responsive r\u00e9sum\u00e9-review interface, Flask backend routes and SQLite storage, and integrated PDF text extraction and in-browser r\u00e9sum\u00e9 rendering.",
       "projectType": null,
       "releaseDate": null,
       "lastUpdated": null
