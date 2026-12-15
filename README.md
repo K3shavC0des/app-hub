@@ -103,7 +103,7 @@ Place optimized icons in `assets/icons/` and screenshots in `assets/screenshots/
 
 ## GitHub Pages deployment
 
-Source has been pushed to K3shavC0des/app-hub. GitHub Pages is not enabled yet: the collaborator account has write access but the Pages creation API returned HTTP 404. The owner must enable branch deployment (main, root) in Settings → Pages. No DNS records were modified. Use a separate repository, for example `K3shavC0des/app-hub`, keeping portfolio, umbrella and individual application repositories independent.
+The live repository is [K3shavC0des/app-hub](https://github.com/K3shavC0des/app-hub), deployed at https://apps.keshav.fyi. GitHub Actions publishes the static files directly using `.github/workflows/static-pages.yml`; no Jekyll build or Node installation is required. The custom domain is configured and its certificate is approved. Changes pushed to `main` deploy automatically. The following branch-publishing steps are an alternative for a new installation; do not switch this existing repository away from Actions.
 
 1. Create the repository in Keshav's account. Copy the contents of this directory into its root, including `.nojekyll` and `CNAME`. Review the files and commit them.
 2. In repository **Settings → Pages**, choose **Deploy from a branch**, then the default branch and **/(root)**. No Node installation/build command is needed. The branch deployment may use GitHub's internal Actions workflow; this project needs no custom Actions file.
