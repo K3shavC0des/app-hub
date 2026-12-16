@@ -24,13 +24,15 @@ html{scroll-padding-top:90px}body{padding-top:0!important}.review-header{positio
 @media(max-height:700px){.mobile-navigation-title{margin-top:20px}.mobile-navigation-links a{min-height:46px;padding-block:7px;font-size:20px}.mobile-navigation-bottom{padding-top:18px}.mobile-navigation-bottom p{margin-top:14px;padding-top:14px}}
 @media(prefers-reduced-motion:reduce){.mobile-navigation{animation:none}}
 
-/* Yellow rectangular framing around the shared blue navigation highlight. */
-:root{--menu-outline:#ffd400;--menu-highlight-bg:#25334c;--menu-highlight-text:#c6d2ff}
-:root[data-theme=light]{--menu-outline:#7a6000;--menu-highlight-bg:#eaf0ff;--menu-highlight-text:#234edb}
-.review-links a,.mobile-navigation-links a{border-radius:5px}
-.review-links a:is(:hover,:focus,:active,.is-menu-pressed,[aria-current=page]),.mobile-navigation-links a:is(:hover,:focus,:active,.is-menu-pressed,[aria-current=page]){background:var(--menu-highlight-bg);color:var(--menu-highlight-text);box-shadow:inset 0 0 0 2px var(--menu-outline)}
-.review-links a:focus-visible,.mobile-navigation-links a:focus-visible{outline:2px solid var(--menu-outline);outline-offset:3px}
-.review-menu:is(:hover,:focus-visible,:active,.is-menu-pressed),.mobile-navigation-close:is(:hover,:focus-visible,:active,.is-menu-pressed){background:var(--menu-highlight-bg);color:var(--menu-highlight-text);box-shadow:inset 0 0 0 2px var(--menu-outline);border-color:transparent;border-radius:5px}
-.review-menu:focus-visible,.mobile-navigation-close:focus-visible{outline:2px solid var(--menu-outline);outline-offset:3px}
 
-.review-links a,.mobile-navigation-links a,.review-menu,.mobile-navigation-close{transition:background-color .15s ease,color .15s ease}
+/* Navigation shares the Skills/Video Footage surface and full-width top rule. */
+:root{--menu-rule:#ffd400;--menu-surface:#17222d}:root[data-theme=light]{--menu-rule:#7a6000;--menu-surface:#fff}
+.review-links a,.mobile-navigation-links a,.review-menu,.mobile-navigation-close{position:relative;overflow:hidden;border-radius:6px;box-shadow:none;transition:background .2s ease}
+.review-links a::before,.mobile-navigation-links a::before,.review-menu::before,.mobile-navigation-close::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--menu-rule);transform:scaleX(0);transform-origin:left;transition:transform .25s ease;pointer-events:none}
+.review-links a:is(:hover,:focus-visible,:active,.is-menu-pressed,[aria-current=page]),.mobile-navigation-links a:is(:hover,:focus-visible,:active,.is-menu-pressed,[aria-current=page]),.review-menu:is(:hover,:focus-visible,:active,.is-menu-pressed),.mobile-navigation-close:is(:hover,:focus-visible,:active,.is-menu-pressed){background:var(--menu-surface);box-shadow:none}
+.review-links a:is(:hover,:focus-visible,:active,.is-menu-pressed,[aria-current=page])::before,.mobile-navigation-links a:is(:hover,:focus-visible,:active,.is-menu-pressed,[aria-current=page])::before,.review-menu:is(:hover,:focus-visible,:active,.is-menu-pressed)::before,.mobile-navigation-close:is(:hover,:focus-visible,:active,.is-menu-pressed)::before{transform:scaleX(1)}
+.review-links a[aria-current=page],.mobile-navigation-links a[aria-current=page]{color:#a1b6ff}:root[data-theme=light] .review-links a[aria-current=page],:root[data-theme=light] .mobile-navigation-links a[aria-current=page]{color:#234edb}
+.review-links a:focus-visible,.mobile-navigation-links a:focus-visible,.review-menu:focus-visible,.mobile-navigation-close:focus-visible{outline:2px solid var(--menu-rule);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.review-links a,.mobile-navigation-links a,.review-menu,.mobile-navigation-close,.review-links a::before,.mobile-navigation-links a::before,.review-menu::before,.mobile-navigation-close::before{transition:none}}
+
+:root[data-theme=light] .review-links a:is(:hover,:focus-visible,:active,.is-menu-pressed,[aria-current=page]),:root[data-theme=light] .mobile-navigation-links a:is(:hover,:focus-visible,:active,.is-menu-pressed,[aria-current=page]){background:var(--menu-surface)}
